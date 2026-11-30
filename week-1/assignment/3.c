@@ -6,8 +6,8 @@ int main()
     int credit = 18;
     float requiredGrade = 2.00;
   //-------------------------
-    float GPA = 0;
+    float GPA = (requiredGrade * (preCredit + credit) - (preGrade * preCredit))/credit;
+    printf("The GPA this semester should be %.2f",GPA);
 
-    printf("The GPA this semester should be %.2f",GPA)
     return 0;
 }
