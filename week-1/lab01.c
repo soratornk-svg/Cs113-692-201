@@ -16,7 +16,7 @@ char chat[50] = "chat";// --> [c,h,a,t,\0]
 
 /*
 ##NOTE
-primative data type
+primitive data type
 %d %f %ld - number 
 %u %lf
 if used wrong type will be 0
