@@ -11,11 +11,11 @@
 
 ********************************
 ## WEEK 2
-
-
-
-
-
+- User input - fgets(), getchar()
+- if else
+- boolean
+- while loop ,for loop
+- เปิดทำโจทย์ lab C ครั้งที่ 2
 ********************************
 ## WEEK 3
 
