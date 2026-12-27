@@ -23,11 +23,10 @@
 - เปิดทำโจทย์ lab C ครั้งที่ 3
 ********************************
 ## WEEK 4
-
-
-
-
-
+- Array 
+- Indexing
+- Bit operation
+- lab so hard (i hate diamond)
 ********************************
 ## WEEK 5
 
