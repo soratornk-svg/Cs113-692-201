@@ -2,11 +2,11 @@
 #define M.PI 3.14
 /*bx01111011*/
 
-//4bits
+//4 bytes * 8 = 32 bits
 int a = 100; 
 float b = 100.00f;
 long c = 1000; 
-//8bits
+//8 bytes * 8 = 64 bits
 unsigned int d = 1000; 
 double e = 200.00f; 
 unsigned long long f = 3000000; 
