@@ -29,11 +29,10 @@
 - lab so hard (i hate diamond)
 ********************************
 ## WEEK 5
-
-
-
-
-
+- struggling with pointer
+- mangagnig memory size
+- function lover
+- array
 ********************************
 ## WEEK 6
 
